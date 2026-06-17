@@ -11,7 +11,7 @@ public class Participation {
 
     @Id
     @GeneratedValue
-    @Column(name = "event_id")
+    @Column(name = "participation_id")
     private UUID id;
 
     @ManyToOne

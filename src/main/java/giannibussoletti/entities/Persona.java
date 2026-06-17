@@ -22,7 +22,7 @@ public class Persona {
     @Column(name = "surname", nullable = false)
     private String surname;
 
-    @Column(name = "mail", nullable = false)
+    @Column(name = "email", nullable = false)
     private String email;
 
     @Column(name = "born_date", nullable = false)
