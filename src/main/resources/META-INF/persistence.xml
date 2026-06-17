@@ -3,7 +3,10 @@
              version="2.1" xmlns="http://xmlns.jcp.org/xml/ns/persistence"
              xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
     <persistence-unit name="beu1s3g3expu">
-
+        <class>giannibussoletti.entities.Event</class>
+        <class>giannibussoletti.entities.Persona</class>
+        <class>giannibussoletti.entities.Location</class>
+        <class>giannibussoletti.entities.Participation</class>
         <properties>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/beu1s3g3ex"/>
             <property name="jakarta.persistence.jdbc.user" value="postgres"/>
