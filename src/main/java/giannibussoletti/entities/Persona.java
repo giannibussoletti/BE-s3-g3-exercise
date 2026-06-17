@@ -36,6 +36,18 @@ public class Persona {
     private List<Participation> partecipationList;
 
 
+    public Persona(String name, String surname, String email, LocalDate bornDate, Gender gender) {
+        this.name = name;
+        this.surname = surname;
+        this.email = email;
+        this.bornDate = bornDate;
+        this.gender = gender;
+    }
+
     public Persona() {
+    }
+
+    public UUID getId() {
+        return id;
     }
 }

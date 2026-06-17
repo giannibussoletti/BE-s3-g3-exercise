@@ -20,7 +20,16 @@ public class Location {
     @Column(name = "location_name", nullable = false)
     private String locationName;
 
+    public Location(Event eventId, String locationName) {
+        this.eventId = eventId;
+        this.locationName = locationName;
+    }
+
     public Location() {
+    }
+
+    public UUID getId() {
+        return id;
     }
 }
 

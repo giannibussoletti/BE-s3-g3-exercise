@@ -35,9 +35,19 @@ public class Event {
     private List<Location> locationList;
 
 
+    public Event(String name, LocalDate date, String description, EventType eventType, int numMaxGuest) {
+        this.name = name;
+        this.date = date;
+        this.description = description;
+        this.eventType = eventType;
+        this.numMaxGuest = numMaxGuest;
+    }
+
     public Event() {
     }
 
-    ;
+    public UUID getId() {
+        return id;
+    }
 }
 

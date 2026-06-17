@@ -26,8 +26,16 @@ public class Participation {
     @Enumerated(EnumType.STRING)
     private Confirmation confirmation;
 
+    public Participation(Event event, Persona persona, Confirmation confirmation) {
+        this.event = event;
+        this.persona = persona;
+        this.confirmation = confirmation;
+    }
+
     public Participation() {
     }
 
-    ;
+    public UUID getId() {
+        return id;
+    }
 }
